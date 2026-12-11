@@ -3,3 +3,8 @@ Run in Powershell :
 powershell -command "Get-CimInstance -ClassName Win32_BIOS | Select-Object SerialNumber"
 
 (Get-CimInstance Win32_BIOS).SerialNumber
+
+
+For Linux:
+
+sudo dmidecode -s system-serial-number
